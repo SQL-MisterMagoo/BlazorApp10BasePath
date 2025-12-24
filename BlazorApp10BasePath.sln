@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11304.161
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp10BasePath", "BlazorApp10BasePath.csproj", "{AD21BC8F-0739-4992-A696-8887DE2318F4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{089100B1-113F-4E66-888A-E83F3999EAFD}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD21BC8F-0739-4992-A696-8887DE2318F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD21BC8F-0739-4992-A696-8887DE2318F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD21BC8F-0739-4992-A696-8887DE2318F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD21BC8F-0739-4992-A696-8887DE2318F4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A8A995BC-70C7-45D6-BDCD-0E3C39C3D870}
+	EndGlobalSection
+EndGlobal
